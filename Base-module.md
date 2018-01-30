@@ -29,7 +29,7 @@ None
         {
             "scriptPubKey":
             {
-                "reqSigs": 1,
+                "regSigs": 1,
                 "hex": "2103e3e8f17d8a39e4b541713534ddf4e1c826a874b888e00a8d8a3b2f892a03150fac",
                 "addresses": ["1Q8HJw4JNa83nv68GdtKCWsy97ZvC5TkCV"],
                 "asm": "03e3e8f17d8a39e4b541713534ddf4e1c826a874b888e00a8d8a3b2f892a03150f OP_CHECKSIG",
@@ -66,7 +66,7 @@ None
 
 ### `GET` transaction/prepare
 #### Description
-Create a simple raw transaction that sends an amount of color to another address.
+Create a simple raw transaction that sends an amount of bitcoin to another address.
 #### Parameter
 | Field | Type | Description |
 | --- | --- | --- |
@@ -95,9 +95,9 @@ Broadcast transaction.
 
 ### `POST` general-transaction/prepare
 #### Description
-Create a general raw transaction that sends colors from multiple addresses to others.
-The first sender should pay the tx-fee. (The parameters do not include tx-fee)
-If you add a `op_return_data` to the json request, the transaction type would be automatically changed to `CONTRACT`.
+Create a general raw transaction that sends bitcoin from multiple addresses to others.
+Each sender should decide the amount and fee they want to provide.
+`op_return_data` is optional for recording extra information on chain.
 #### Parameter
 ```
 {
