@@ -305,7 +305,7 @@ None
         {
             "tx": "23363f3bfedcbac7fc1897bf45d9f3d7a8477a9554cd67684ba9c84b042ddd2b",
             "n": "3",
-            "op_return_data": "坦力"
+            "op_return_data": "Hello blockchain."
         },
         ...
     ]
