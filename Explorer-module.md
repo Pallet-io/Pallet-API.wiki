@@ -217,7 +217,7 @@ Create a simple raw transaction that sends an amount of color to another address
 | from_address | str | address |
 | to_address | str | address |
 | amount | str | amount |
-| op_return_data (optional) | str | op return data (max 128KB) |
+| op_return_data (optional) | str | op return data (max 80 bytes) |
 #### Sample Response
 ```
 {
@@ -229,8 +229,8 @@ Create a simple raw transaction that sends an amount of color to another address
 ### `POST` general-transaction/prepare
 #### Description
 Create a general raw transaction that sends colors from multiple addresses to others.
-The first sender should pay the tx-fee. (The parameters do not include tx-fee)
-If you add a `op_return_data` to the json request, the transaction type would be automatically changed to `CONTRACT`.
+Each sender should decide the amount and fee they want to provide.
+`op_return_data` is optional for recording extra information on chain.
 #### Parameter
 ```
 {
