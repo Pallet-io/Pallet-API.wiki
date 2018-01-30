@@ -73,7 +73,7 @@ Create a simple raw transaction that sends an amount of bitcoin to another addre
 | from_address | str | address |
 | to_address | str | address |
 | amount | str | amount |
-| op_return_data (optional) | str | op return data (max 128KB) |
+| op_return_data (optional) | str | op return data (max 80 bytes) |
 #### Sample Response
 ```
 {
