@@ -3,15 +3,15 @@
 ## API endpoints
 ### Transation
 * `GET` transaction/[:tx_id]
-* `GET` transaction/prepare `[TODO]`
+* `GET` transaction/prepare
 * `POST` transaction/send
-* `POST` general-transaction/prepare `[TODO]`
+* `POST` general-transaction/prepare
 
 ### Balance
 * `GET` balance/[:address]
 
 ### UTXO
-* `GET` addresses/[:address]/utxo `[TODO]`
+* `GET` addresses/[:address]/utxo
 
 ## Transaction APIs
 ### `GET` transaction/[:tx_id]
